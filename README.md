@@ -2,6 +2,8 @@
 
 Official PyTorch implementation of **CKAA**, a class-incremental learning framework built on Vision Transformers. 
 
+Our paper [CKAA: Cross-subspace Knowledge Alignment and Aggregation for Robust Continual Learning](https://arxiv.org/abs/2507.09471) is accepted by IEEE Transactions on Image Processing (TIP), Aug 2026.
+
 ![CKAA framework](framework.png)
 
 ## Highlights
