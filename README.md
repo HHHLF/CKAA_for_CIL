@@ -147,6 +147,15 @@ Training logs are written to:
 logs/<logs-suffix>.txt
 ```
 
-## License
+## Citation
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+If you find this work useful, please consider citing:
+
+```bibtex
+@article{he2025ckaa,
+  title={Ckaa: Cross-subspace knowledge alignment and aggregation for robust continual learning},
+  author={He, Lingfeng and Cheng, De and Ma, Zhiheng and Wang, Huaijie and Zhang, Dingwen and Wang, Nannan and Gao, Xinbo},
+  journal={arXiv preprint arXiv:2507.09471},
+  year={2025}
+}
+```
